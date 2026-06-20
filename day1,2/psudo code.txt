@@ -1,0 +1,25 @@
+# Psudo code 
+# write a psudo code for average of  numbers
+# 1. Start
+# 2. Take input from the user for the number of elements    
+# 3. Initialize a variable sum to 0
+# 4. Loop through the range of number of elements
+# 5. Take input from the user for each number and add it to the sum variable
+# 6. Calculate the average by dividing the sum by the number of elements
+# 7. Print the average
+# Average of numbers END
+
+below is the CODE 
+
+num_elements = int(input("Enter the number of elements "))      
+sum = 0
+for i in range(num_elements):
+    num = float(input("Enter a number "))
+    sum += num
+average = sum / num_elements
+print("The average is ", average)
+
+psudocode 2
+
+
+

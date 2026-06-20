@@ -1,0 +1,5 @@
+WARNING is raised
+INFO is updated 
+ERROR file not found
+WARNING love is fake
+ERROR out of space

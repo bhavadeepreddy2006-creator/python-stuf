@@ -1,0 +1,29 @@
+
+#decision making ability
+#control flow decides
+#1.how many times to execute what to execute
+
+#human analogy:
+'''
+if it rains --> take umbrella
+if marks > 40 --> pass
+if password correct --> login
+
+'''
+
+#program  also needs decision making ability
+#control flow: determines
+#which atatements to execute and in what order
+'''
+
+3- types of control flow
+1. sequential:top to bottom execution
+2. conditional: decision making
+3.looping: repetition
+
+'''
+#if --> to 
+#syntax:
+if condition:
+    statements 
+    

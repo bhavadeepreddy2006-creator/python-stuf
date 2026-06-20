@@ -1,0 +1,43 @@
+git is a version controll
+
+
+project.doc
+project1.doc --->2nd version
+project2.doc ---> 3rd version
+
+
+which file is newest
+who changed what?
+If deleted -- we can recover the code unitl the code is perminently deleted
+multiple people can work together
+
+git founder
+Linus Torvalds ---> In 2005
+
+
+Git Architecture
+        
+        Working directory(system editor)
+                |
+        staging area(Git add)
+        Temporary area before comit
+                |
+        Local Repository(Git comit)
+        area after comit which is with in system
+                |
+        Remote Repository(Git push,Github)
+
+
+    create a file
+          |
+        git add
+          | 
+     staging area
+          |
+       git comit
+          |
+    Local Repository
+          |
+       Git push
+          |
+cloud (remote Repository)

@@ -1,0 +1,134 @@
+What is programming ?
+The set of instructions passed to computer to do some 
+task
+
+Programming is a mode of langusge(communicatoion)
+
+
+what is python?
+python is a high level dynamic programming language
+
+Features?
+1. Easy to understand : human readable
+2. interpreted : Line by line execution
+3. both compiled and interpreted
+
+
+Example : C-Programming
+                     Program
+                       |
+                    compiler
+                       |
+                    Machine language
+  
+
+  EXECUTION FLOW OF PYTHON.
+compiler ---> generate the byte code 
+
+               python programming
+                      |
+                 interpreter
+                      |
+                 Bytecode(intermediate) Portability becomes easier
+                      |
+                 (PVM) Python virtual machine
+                      |
+                 Machine Language(Binary language)        
+                     
+
+4. Dynamically typed:
+ C : int a =10; c---4bytes 
+
+ Dynamic memory Allocation:
+ malloc;freed;calloc;realloc
+
+ Py :  a = 20  python ---> (28bytes)
+
+
+ Garbage collector
+
+ reference count ---> 0 (Automatically freed)
+
+ OOPS is modular programming which means  grouping od data
+
+ Data types:
+ 1. Numeric = int,float,complex
+ 2.Sequence = List,tuple,range,Strings
+ 3. Boolean : Bool
+ 4.Sets: set,frozenset
+ 5.mapping : dict  
+
+
+Main primitive datatypes
+
+1. int = numbers
+2. float = decimsl numbers
+3. Bool =t/f
+4. Strings = single double triple ' '
+5. none = 
+
+
+
+we need to find the first non repeating character?in a given 
+String
+  
+   string = sequence of characters
+
+ string --->slicing
+
+
+str = "a a b b c c h c c"
+       0 1 2 3 4 5 6 7 8 
+    str[0] == a
+    str[1] == str[0]
+.........{h}     
+
+
+#strings : " sequence of number"
+name = "Masnih"
+
+name[0:3]
+
+#sclicing : str[start:end:step]
+#built in methods:
+
+name.upper()
+
+R ---> Read
+E ---> Evaluate
+P ---> Print
+L ---> Loop 
+
+
+
+
+
+
+DAY 2
+
+
+
+x = 100
+print(x)
+
+_name='moin'
+print(_name)    
+
+age =26
+Age = 28
+
+print(age)
+
+# no special charCters allowed in variable name except _
+# variable name should not start with number    
+# variable name should not be a keyword
+# python is case sensitive language
+
+input = input("enter the value")
+print(input)
+
+# input function always return a string value
+# if we want to take a number as input we need to convert it into int or float
+# for example if we want to take age as input we need to convert it into int
+age = int(input("enter your age"))
+
